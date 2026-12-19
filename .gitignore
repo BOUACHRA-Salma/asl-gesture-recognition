@@ -1,0 +1,13 @@
+# Ignorer les vidéos et gros datasets
+*.mp4
+*.avi
+*.mov
+*.zip
+data/
+dataset/
+raw_videos/
+
+# Ignorer les fichiers temporaires Python/Colab
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
