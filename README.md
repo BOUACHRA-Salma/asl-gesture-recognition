@@ -68,5 +68,6 @@ L'architecture exploite la complémentarité des couches convolutives et récurr
 
 ### 1. Cloner le dépôt
 ```bash
-git clone [https://github.com/](https://github.com/)<VOTRE_USERNAME>/<NOM_DU_REPO>.git
-cd <NOM_DU_REPO>
+git clone [https://github.com/](https://github.com/)BOUACHRA-Salma/asl-gesture-recognition.git
+cd asl-gesture-recognition
+
